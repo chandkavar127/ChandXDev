@@ -1,0 +1,8 @@
+﻿<asp:Button runat="server" BackColor="#66FFFF" BorderColor="#3399FF" BorderStyle="Solid" BorderWidth="3px" Font-Bold="True" Font-Size="Medium" Font-Strikeout="False" ForeColor="#3399FF" SkinID="btn2" />
+<asp:Button runat="server" BackColor="#99FF66" BorderColor="#009900" BorderStyle="Solid" BorderWidth="3px" Font-Bold="True" Font-Size="Medium" Font-Strikeout="False" ForeColor="#009900" SkinID="btn1" />
+<asp:Button runat="server" BackColor="#fc6565" BorderColor="#6d0a0a" BorderStyle="Solid" BorderWidth="3px" Font-Bold="True" Font-Size="Medium" Font-Strikeout="False" ForeColor="#6d0a0a" SkinID="btn3" />
+<asp:Button runat="server" BackColor="#cecece" BorderColor="#858585" BorderStyle="Solid" BorderWidth="3px" Font-Bold="True" Font-Size="Medium" Font-Strikeout="False" ForeColor="#858585" SkinID="btn4" />
+<asp:TextBox skinID="textbox" runat="server" Height="30px"></asp:TextBox>
+<asp:Label skinID="lbl" runat="server" Font-Size="X-Large"></asp:Label>
+<asp:TableCell skinID="row" runat="server" BorderColor="Blue" BorderWidth="1px"  VerticalAlign="Middle" HorizontalAlign="Center"></asp:TableCell>
+<asp:Label skinID="title" runat="server" Font-Underline="True"></asp:Label>
